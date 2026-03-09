@@ -1,0 +1,77 @@
+body{
+margin:0;
+font-family:Arial;
+}
+
+.container{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:tomato;
+}
+
+.card{
+text-align:center;
+padding:40px;
+border-radius:12px;
+background:rgb(222, 234, 166);
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+/* transform:scale(1.05); */
+background-color: rgb(243, 243, 115);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.timer{
+font-size:45px;
+margin:20px 0;
+font-weight:bold;
+}
+
+.buttons{
+display:flex;
+gap:10px;
+justify-content:center;
+}
+
+button{
+padding:10px 20px;
+border:none;
+border-radius:6px;
+color:white;
+font-weight: bold;
+cursor:pointer;
+transition:0.2s;
+}
+
+button:hover{
+transform:translateY(-3px);
+opacity:0.9;
+}
+
+.startBtn{
+background:rgb(70, 159, 70);
+}
+
+.startBtn:hover{
+  background-color: green;
+}
+.pauseBtn{
+background:rgb(201, 147, 47);
+}
+
+.pauseBtn:hover{
+  background-color: orange;
+}
+
+.resetBtn{
+background:rgb(193, 51, 51);
+}
+
+.resetBtn:hover{
+  background-color: red;
+}
